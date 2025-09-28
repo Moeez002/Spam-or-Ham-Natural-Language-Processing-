@@ -1,0 +1,13 @@
+Import dataset
+check for null values and deal with them
+check for duplicated and deal with them
+lower case you data
+remove numerical data, punctuations and special characters
+create tokens
+stopword removal
+stemming(reducing words to base words like changing to chang)
+joining the tokens again with space in between like converting list into string
+train test splitting
+count vectorization or tfidf (conversion of textual data to numerical)
+applying models
+evaluation using confusion matrix, precision, f1score and recall.
