@@ -37,7 +37,7 @@ After cleaning, duplicates and missing data were removed for better model qualit
 
 ## 🚀 Installation & Usage
 1. Clone the Repository:
-   git clone https://github.com/yourusername/NLP_SPAM_NOSPAM.git  
+   git clone https://github.com/Moeez002/NLP_SPAM_NOSPAM.git  
    cd NLP_SPAM_NOSPAM  
 
 2. Install Dependencies:
@@ -61,4 +61,5 @@ Pull requests are welcome! For major changes, please open an issue first to disc
 
 ## 📜 License
 This project is licensed under the MIT License – see the LICENSE file for details.
+
 
